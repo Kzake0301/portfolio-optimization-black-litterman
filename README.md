@@ -24,7 +24,7 @@ The project moves from backward-looking diagnostics (**Markowitz optimization, C
 ---
 
 ## Visual Highlights
-- `<img width="1400" height="880" alt="fig1_frontier" src="https://github.com/user-attachments/assets/c35ad309-0e70-4ddf-9706-1167f552825b" />`
+- <img width="1950" height="2100" alt="factor_loadings_heatmap" src="https://github.com/user-attachments/assets/7ea22349-16bf-4194-84c8-5e2a064a2168" />
 - <img width="2600" height="1500" alt="efficient_frontier" src="https://github.com/user-attachments/assets/35f917aa-d126-41a0-87f2-b227e17ed505" />
 
 ---
