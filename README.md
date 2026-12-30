@@ -24,9 +24,8 @@ The project moves from backward-looking diagnostics (**Markowitz optimization, C
 ---
 
 ## Visual Highlights
-*(Replace filenames below with your actual uploaded PNG names)*
-- `[part1_markowitz_ff5/figures/efficient_frontier.png]`
-- `[part2_attribution_black_litterman/figures/stock_selection_decomp.png]`
+- `<img width="1400" height="880" alt="fig1_frontier" src="https://github.com/user-attachments/assets/c35ad309-0e70-4ddf-9706-1167f552825b" />`
+- <img width="2600" height="1500" alt="efficient_frontier" src="https://github.com/user-attachments/assets/35f917aa-d126-41a0-87f2-b227e17ed505" />
 
 ---
 
